@@ -1,0 +1,616 @@
+{
+  "coordinate_system": "Unity metres [x,footHeight,z], +z is Blender +y",
+  "paths": {
+    "west_ramp_stairs_garden": {
+      "waypoints": [
+        {
+          "unity": [
+            4.9,
+            0.534,
+            2.4
+          ],
+          "support": "M177 main paved parcel"
+        },
+        {
+          "unity": [
+            3.4,
+            0.534,
+            2.47
+          ],
+          "support": "M177 main paved parcel"
+        },
+        {
+          "unity": [
+            2.9,
+            0.54,
+            2.87
+          ],
+          "support": "Traced C approach - asphalt coping and solid ramp"
+        },
+        {
+          "unity": [
+            -0.162,
+            0.727,
+            2.896
+          ],
+          "support": "Traced C approach - asphalt coping and solid ramp"
+        },
+        {
+          "unity": [
+            -2.659,
+            0.935,
+            3.838
+          ],
+          "support": "Traced C approach - asphalt coping and solid ramp"
+        },
+        {
+          "unity": [
+            -4.435,
+            1.142,
+            5.811
+          ],
+          "support": "Traced C approach - asphalt coping and solid ramp"
+        },
+        {
+          "unity": [
+            -5.089,
+            1.344,
+            8.321
+          ],
+          "support": "Traced C approach - asphalt coping and solid ramp"
+        },
+        {
+          "unity": [
+            -4.652,
+            1.563,
+            11.104
+          ],
+          "support": "Traced C approach - asphalt coping and solid ramp"
+        },
+        {
+          "unity": [
+            -2.977,
+            1.833,
+            14.158
+          ],
+          "support": "Traced C approach - asphalt coping and solid ramp"
+        },
+        {
+          "unity": [
+            -0.262,
+            2.124,
+            16.745
+          ],
+          "support": "Traced C approach - asphalt coping and solid ramp"
+        },
+        {
+          "unity": [
+            3.45,
+            2.454,
+            18.85
+          ],
+          "support": "Traced C approach - asphalt coping and solid ramp"
+        },
+        {
+          "unity": [
+            7.377,
+            2.775,
+            20.186
+          ],
+          "support": "Traced C approach - asphalt coping and solid ramp"
+        },
+        {
+          "unity": [
+            11.17,
+            3.071,
+            20.654
+          ],
+          "support": "Traced C approach - asphalt coping and solid ramp"
+        },
+        {
+          "unity": [
+            13.423,
+            3.195,
+            20.559
+          ],
+          "support": "Traced C approach - asphalt coping and solid ramp"
+        },
+        {
+          "unity": [
+            14.1,
+            3.195,
+            21.02
+          ],
+          "support": "Upper_landing_individually_set_fired_clay_pavers.001"
+        },
+        {
+          "unity": [
+            15.3,
+            3.195,
+            21.42
+          ],
+          "support": "Upper_landing_individually_set_fired_clay_pavers.001"
+        },
+        {
+          "unity": [
+            16.7,
+            3.195,
+            21.44
+          ],
+          "support": "Upper_landing_individually_set_fired_clay_pavers.001"
+        },
+        {
+          "unity": [
+            16.89,
+            3.194,
+            21.41
+          ],
+          "support": "Flamed_granite_treads_projecting_bullnoses.001"
+        },
+        {
+          "unity": [
+            17.159,
+            3.028,
+            21.41
+          ],
+          "support": "Flamed_granite_treads_projecting_bullnoses.001"
+        },
+        {
+          "unity": [
+            17.428,
+            2.862,
+            21.41
+          ],
+          "support": "Flamed_granite_treads_projecting_bullnoses.001"
+        },
+        {
+          "unity": [
+            17.697,
+            2.696,
+            21.41
+          ],
+          "support": "Flamed_granite_treads_projecting_bullnoses.001"
+        },
+        {
+          "unity": [
+            17.966,
+            2.53,
+            21.41
+          ],
+          "support": "Flamed_granite_treads_projecting_bullnoses.001"
+        },
+        {
+          "unity": [
+            18.235,
+            2.364,
+            21.41
+          ],
+          "support": "Flamed_granite_treads_projecting_bullnoses.001"
+        },
+        {
+          "unity": [
+            18.504,
+            2.199,
+            21.41
+          ],
+          "support": "Flamed_granite_treads_projecting_bullnoses.001"
+        },
+        {
+          "unity": [
+            18.773,
+            2.033,
+            21.41
+          ],
+          "support": "Flamed_granite_treads_projecting_bullnoses.001"
+        },
+        {
+          "unity": [
+            19.042,
+            1.867,
+            21.41
+          ],
+          "support": "Flamed_granite_treads_projecting_bullnoses.001"
+        },
+        {
+          "unity": [
+            19.311,
+            1.701,
+            21.41
+          ],
+          "support": "Flamed_granite_treads_projecting_bullnoses.001"
+        },
+        {
+          "unity": [
+            19.58,
+            1.535,
+            21.41
+          ],
+          "support": "Flamed_granite_treads_projecting_bullnoses.001"
+        },
+        {
+          "unity": [
+            19.849,
+            1.369,
+            21.41
+          ],
+          "support": "Flamed_granite_treads_projecting_bullnoses.001"
+        },
+        {
+          "unity": [
+            20.118,
+            1.203,
+            21.41
+          ],
+          "support": "Flamed_granite_treads_projecting_bullnoses.001"
+        },
+        {
+          "unity": [
+            20.387,
+            1.037,
+            21.41
+          ],
+          "support": "Flamed_granite_treads_projecting_bullnoses.001"
+        },
+        {
+          "unity": [
+            20.656,
+            0.871,
+            21.41
+          ],
+          "support": "Flamed_granite_treads_projecting_bullnoses.001"
+        },
+        {
+          "unity": [
+            20.925,
+            0.705,
+            21.41
+          ],
+          "support": "Flamed_granite_treads_projecting_bullnoses.001"
+        },
+        {
+          "unity": [
+            21.4,
+            0.537,
+            21.43
+          ],
+          "support": "Recessed stair foot - flush paving through east portal"
+        },
+        {
+          "unity": [
+            22.12,
+            0.537,
+            21.4
+          ],
+          "support": "Recessed stair foot - flush paving through east portal"
+        },
+        {
+          "unity": [
+            23.02,
+            0.537,
+            20.93
+          ],
+          "support": "Recessed stair foot - flush paving through east portal"
+        },
+        {
+          "unity": [
+            23.84,
+            0.534,
+            20.25
+          ],
+          "support": "M177 main paved parcel"
+        },
+        {
+          "unity": [
+            24.7,
+            0.534,
+            19.82
+          ],
+          "support": "M177 main paved parcel"
+        },
+        {
+          "unity": [
+            26.3,
+            0.534,
+            19.75
+          ],
+          "support": "M177 main paved parcel"
+        },
+        {
+          "unity": [
+            28.4,
+            0.534,
+            19.65
+          ],
+          "support": "M177 main paved parcel"
+        },
+        {
+          "unity": [
+            30.1,
+            0.534,
+            19.4
+          ],
+          "support": "M177 main paved parcel"
+        },
+        {
+          "unity": [
+            32.15,
+            0.534,
+            18.86
+          ],
+          "support": "M177 main paved parcel"
+        },
+        {
+          "unity": [
+            35.6,
+            0.534,
+            18.8
+          ],
+          "support": "M177 main paved parcel"
+        },
+        {
+          "unity": [
+            39.7,
+            0.534,
+            18.7
+          ],
+          "support": "M177 main paved parcel"
+        },
+        {
+          "unity": [
+            43.9,
+            0.534,
+            18.68
+          ],
+          "support": "M177 main paved parcel"
+        }
+      ],
+      "clear_width_m": 0.62,
+      "path_samples": 1164,
+      "support_surfaces": {
+        "M177 main paved parcel": 389,
+        "Traced C approach - asphalt coping and solid ramp": 574,
+        "Ivory cycle edge and center markings": 5,
+        "Recessed cycle deck - continuous masonry upstand": 11,
+        "Upper_landing_individually_set_fired_clay_pavers.001": 52,
+        "Flamed_granite_treads_projecting_bullnoses.001": 94,
+        "Double_graphite_traction_inserts.001": 2,
+        "Recessed stair foot - flush paving through east portal": 37
+      }
+    },
+    "garden_to_fitness_approach": {
+      "waypoints": [
+        {
+          "unity": [
+            32.15,
+            0.534,
+            18.86
+          ],
+          "support": "M177 main paved parcel"
+        },
+        {
+          "unity": [
+            32.0,
+            0.534,
+            17.2
+          ],
+          "support": "M177 main paved parcel"
+        },
+        {
+          "unity": [
+            31.65,
+            0.534,
+            14.4
+          ],
+          "support": "M177 main paved parcel"
+        },
+        {
+          "unity": [
+            31.65,
+            0.534,
+            10.3
+          ],
+          "support": "M177 main paved parcel"
+        },
+        {
+          "unity": [
+            31.55,
+            0.534,
+            6.9
+          ],
+          "support": "M177 main paved parcel"
+        },
+        {
+          "unity": [
+            31.5,
+            0.534,
+            3.1
+          ],
+          "support": "M177 main paved parcel"
+        },
+        {
+          "unity": [
+            32.4,
+            0.534,
+            2.14
+          ],
+          "support": "M177 main paved parcel"
+        },
+        {
+          "unity": [
+            38.5,
+            0.534,
+            2.31
+          ],
+          "support": "M177 main paved parcel"
+        },
+        {
+          "unity": [
+            44.8,
+            0.534,
+            2.46
+          ],
+          "support": "M177 main paved parcel"
+        },
+        {
+          "unity": [
+            52.4,
+            0.534,
+            2.64
+          ],
+          "support": "East service and mobility apron"
+        },
+        {
+          "unity": [
+            62.4,
+            0.534,
+            2.87
+          ],
+          "support": "East service and mobility apron"
+        },
+        {
+          "unity": [
+            70.85,
+            0.534,
+            3.07
+          ],
+          "support": "East service and mobility apron"
+        },
+        {
+          "unity": [
+            73.0,
+            0.534,
+            4.22
+          ],
+          "support": "East service and mobility apron"
+        }
+      ],
+      "clear_width_m": 0.62,
+      "path_samples": 933,
+      "support_surfaces": {
+        "M177 main paved parcel": 483,
+        "East service and mobility apron": 450
+      }
+    },
+    "fitness_from_sidewalk": {
+      "waypoints": [
+        {
+          "unity": [
+            73.0,
+            0.534,
+            4.22
+          ],
+          "support": "East service and mobility apron"
+        },
+        {
+          "unity": [
+            78.0,
+            0.534,
+            4.22
+          ],
+          "support": "East service and mobility apron"
+        },
+        {
+          "unity": [
+            82.78,
+            0.534,
+            4.22
+          ],
+          "support": "East service and mobility apron"
+        },
+        {
+          "unity": [
+            83.55,
+            0.534,
+            4.8
+          ],
+          "support": "East service and mobility apron"
+        },
+        {
+          "unity": [
+            83.62,
+            0.541,
+            5.6
+          ],
+          "support": "Fitness court paved border"
+        },
+        {
+          "unity": [
+            83.62,
+            0.541,
+            6.65
+          ],
+          "support": "Fitness court paved border"
+        },
+        {
+          "unity": [
+            83.62,
+            0.541,
+            7.48
+          ],
+          "support": "Fitness court paved border"
+        },
+        {
+          "unity": [
+            83.65,
+            0.64,
+            8.55
+          ],
+          "support": "Independent fitness court turf"
+        },
+        {
+          "unity": [
+            83.65,
+            0.64,
+            10.4
+          ],
+          "support": "Independent fitness court turf"
+        },
+        {
+          "unity": [
+            83.65,
+            0.64,
+            11.65
+          ],
+          "support": "Independent fitness court turf"
+        },
+        {
+          "unity": [
+            83.7,
+            0.64,
+            13.5
+          ],
+          "support": "Independent fitness court turf"
+        },
+        {
+          "unity": [
+            83.75,
+            0.64,
+            15.5
+          ],
+          "support": "Independent fitness court turf"
+        }
+      ],
+      "clear_width_m": 0.62,
+      "path_samples": 357,
+      "support_surfaces": {
+        "East service and mobility apron": 189,
+        "Fitness court paved border": 39,
+        "Independent fitness court turf": 129
+      }
+    }
+  },
+  "checks": {
+    "west_ramp_stairs_garden": {
+      "floor_jumps": [],
+      "body_obstructions": []
+    },
+    "garden_to_fitness_approach": {
+      "floor_jumps": [],
+      "body_obstructions": []
+    },
+    "fitness_from_sidewalk": {
+      "floor_jumps": [],
+      "body_obstructions": []
+    }
+  }
+}
