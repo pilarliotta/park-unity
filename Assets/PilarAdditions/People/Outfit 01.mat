@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Outfit 01
+  m_Shader: {fileID: 4800000, guid: 89a4d1419a6784dbd9e532154d7488ba, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs: []
+    m_Ints: []
+    m_Floats:
+    - _HairY: 2.0694509
+    - _NeckY: 1.8944509
+    - _ShoeY: 0.6089859
+    - _WaistY: 1.3875322
+    m_Colors:
+    - _Bottom: {r: 0.18039216, g: 0.20392157, b: 0.2509804, a: 1}
+    - _Hair: {r: 0.16862746, g: 0.11372549, b: 0.078431375, a: 1}
+    - _Shoes: {r: 0.10980392, g: 0.10980392, b: 0.10980392, a: 1}
+    - _Skin: {r: 0.8784314, g: 0.6745098, b: 0.4117647, a: 1}
+    - _Top: {r: 0.24705882, g: 0.37254903, b: 0.5411765, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
