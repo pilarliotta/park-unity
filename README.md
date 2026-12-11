@@ -3,7 +3,7 @@
 **Urban Futures · MFA Design & Technology, Parsons School of Design, The New School**
 Professor Anthony Deen · Orange Group: Pilar Liotta, Fan, Ada, Lu
 
-A speculative redesign of Honey Locust Park on East 59th Street, built in Unity and walked through at eye level: a free outdoor gym, a "Keep Moving, NYC!" mural, a bike loop, and new places to sit. This repository holds Pilar Liotta's version of the team's Unity project. *Work in progress.*
+A speculative redesign of Honey Locust Park on East 59th Street, built in Unity and walked through at eye level: a free outdoor gym, a "Keep Moving, NYC!" mural, a bike loop, and new places to sit. This is Pilar Liotta's version of the project, built on Lu's Unity model of the park. It is the version presented in class. *Work in progress.*
 
 ## Watch the walkthrough (no Unity needed)
 
@@ -32,7 +32,7 @@ A speculative redesign of Honey Locust Park on East 59th Street, built in Unity 
 ## Credits
 
 - **Pilar Liotta:** mural and gym sign design, fitness court layout, site furniture and people, Unity walkthrough
-- **Team:** Pilar · Fan · Ada · Lu (Orange Group). The base Unity park model was built by the team.
+- **Team:** Pilar · Fan · Ada · Lu (Orange Group). The base Unity park model was built by Lu.
 - Some gym equipment models are free, public-domain 3D assets. Human figures from Renderpeople free models.
 
 ## About the Unity project
